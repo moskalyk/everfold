@@ -1,17 +1,18 @@
 # everfold
-ever thought about carving a slice of the night sky into a mirrored images? what ideas would emerge from new constellations? want to time a wormhole opening? like kaleidoscopes?
+ever thought about carving a slice of the night sky into a mirrored image? what ideas would emerge from new constellations? want to time a wormhole opening? like kaleidoscopes?
 
-everfold is a way to map stars from the night sky into *mirrored* axes.
+[everfold](https://everfold.rnft.life) is a way to map stars from the night sky into *mirrored* axes.
 
 ## TODOs
 - [x] 1-axis mirror
 - [x] magnitude
 - [x] 2-axis
-- [ ] constellations
-- [ ] drawn constellations
-- [ ] magnitude
+- [x] constellations
+- [x] drawn constellations
+- [x] play
+- [ ] auth
 
 ### sources
-[star coordinate source](https://github.com/ofrohn/d3-celestial)
+[stars coordinate source](https://github.com/ofrohn/d3-celestial)
 
 
