@@ -1,25 +1,5 @@
-.counter {
-  font-size: 16px;
-  padding: 5px 10px;
-  border-radius: 5px;
-  color: var(--accent);
-  background: var(--accent-bg);
-  border: 2px solid transparent;
-  transition: border-color 0.3s;
-  margin-bottom: 24px;
-
-  &:hover {
-    border-color: var(--accent-border);
-  }
-  &:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-  }
-}
-
 .hero {
   position: relative;
-
   .base,
   .framework,
   .vite {
@@ -31,28 +11,6 @@
     width: 170px;
     position: relative;
     z-index: 0;
-  }
-
-  .framework,
-  .vite {
-    position: absolute;
-  }
-
-  .framework {
-    z-index: 1;
-    top: 34px;
-    height: 28px;
-    transform: perspective(2000px) rotateZ(300deg) rotateX(44deg) rotateY(39deg)
-      scale(1.4);
-  }
-
-  .vite {
-    z-index: 0;
-    top: 107px;
-    height: 26px;
-    width: auto;
-    transform: perspective(2000px) rotateZ(300deg) rotateX(40deg) rotateY(39deg)
-      scale(0.8);
   }
 }
 
@@ -183,6 +141,18 @@
   }
 }
 
+.dropPlay {
+      background-color: lightgrey;
+  color: white;
+  padding: 16px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+
+.dropPlay:hover{
+    background-color: grey;
+}
 .dropbtn {
   background-color: purple;
   color: white;
@@ -218,7 +188,6 @@
 .dropdown:hover .dropdown-content {
   display: block;
     z-index: 2;
-
 }
 
 .dropdown:hover .dropbtn {
@@ -228,21 +197,20 @@
 
 .legend {
     width: 300px;
-    height: 130px;
+    height: 140px;
     background-size: 20px 20px;
     background-image:
     linear-gradient(to right, lightgrey 1px, transparent 1px),
     linear-gradient(to bottom, lightgrey 1px, transparent 1px);
 }
 
-#sky {
-}
+#sky {}
 
 .header {
-        padding: 5px;
-        width: 80px;
-        margin: auto;
-        left: -50px;        
+    padding: 5px;
+    width: 80px;
+    margin: auto;
+    left: -50px;        
 }
 
 .header:hover {
@@ -292,26 +260,22 @@ li:nth-child(even){
     background: white;
     box-shadow: 4px 4px 20px 2px;
     border: 0px;
-            padding: 5px;
-
+    padding: 5px;
     padding-left: 20px;
     padding-right: 20px;
     border-radius: 5px;
-
 }
 
 .checkout:hover {
     color: grey;
     cursor: pointer;
-        border-radius: 30px;
-
+    border-radius: 30px;
 }
 
 .checkout:disabled {
     color: black;
     cursor: pointer;
-        border-radius: 5px;
-
+    border-radius: 5px;
 }
 
 .range_container {
@@ -319,8 +283,7 @@ li:nth-child(even){
   flex-direction: column;
   width: 80%;
   margin: 35% auto;
-    margin-left: -200px;
-
+  margin-left: -200px;
 }
 
 .sliders_control {
@@ -393,4 +356,52 @@ input[type="range"] {
 #fromSlider {
   height: 0;
   z-index: 1;
+}
+
+#parent {
+  padding: 10px;
+  margin: 0 auto;
+  display: flex;
+  width: 700px;
+  border: 1px solid black;
+}
+
+#l {
+  width: 350px;
+  background: white;
+    padding: 10px;
+  display: inline-block;
+}
+
+#r {
+  display: inline-block;
+  width: 350px;
+  background: lightgrey;
+  box-shadow: 10px 10px 10px;
+    padding: 10px;
+}
+
+@media screen and (max-width: 620px){
+    #parent {
+      padding: 10px;
+      margin: 0 auto;
+      border: 1px solid black;
+      display: block !important;
+      width: 300px;
+    }
+    #l {
+      width: 90%;
+      width: 280px;
+      display: block; /* Stops it from floating */
+      margin: auto; /* Ensures that it is centered */
+      margin-bottom: 25px; /* Space between the stacked elements */
+        
+    }
+    #r {
+        width: 280px;
+        width: 90%;
+        display: block; /* Stops it from floating */
+        margin: auto; /* Ensures that it is centered */
+        margin-bottom: 25px; /* Space between the stacked elements */
+    }
 }
